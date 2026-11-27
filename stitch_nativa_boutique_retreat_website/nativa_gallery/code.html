@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>NATIVA — Gallery</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest': '#20372B',
+        'warm-linen': '#F3EFE5',
+        'moss': '#78866B',
+        'terracotta-clay': '#AD7958',
+        'dark-earth': '#302D26',
+        'white': '#FFFFFF',
+        'terracotta-soft': '#FFEDE4',
+        'moss-soft': '#E7F6D6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#20372B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CEE9D7',
+        'light-on-primary-container': '#082015',
+        'light-secondary': '#3E4B33',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7F6D6',
+        'light-on-secondary-container': '#131F0B',
+        'light-tertiary': '#825435',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDBC7',
+        'light-on-tertiary-container': '#311300',
+        'light-surface': '#F3EFE5',
+        'light-on-surface': '#302D26',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F0E5',
+        'light-surface-container': '#E8E2D7',
+        'light-surface-container-high': '#E6E2D8',
+        'light-surface-variant': '#E6E2D8',
+        'light-on-surface-variant': '#4A463F',
+        'light-outline': '#79776F',
+        'light-outline-variant': '#CAC6BD',
+        'light-inverse-surface': '#20372B',
+        'light-inverse-on-surface': '#F3EFE5',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '80px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.2px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'nav-label': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-reveal': '900ms',
+        'canopy-parting': '2000ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-reveal': '0ms',
+        'canopy-parting': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'canopy-parting': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 border-b border-light-outline-variant px-gutter-xl py-gutter-md">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-gutter-lg">
+        <a href="../homepage/Homepage.html" class="flex flex-col">
+          <span class="font-headline text-headline-sm tracking-widest text-light-primary">NATIVA</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">Boutique Retreat</span>
+        </a>
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../accommodation-catalogue/AccommodationCatalogue.html" data-en="Stay" data-es="Alojamientos" class="font-label text-nav-label text-light-on-surface-variant hover:text-light-primary transition-colors">Stay</a>
+          <a href="../experiences/Experiences.html" data-en="Experiences" data-es="Experiencias" class="font-label text-nav-label text-light-on-surface-variant hover:text-light-primary transition-colors">Experiences</a>
+          <a href="../dining/Dining.html" data-en="Dining" data-es="Gastronomía" class="font-label text-nav-label text-light-on-surface-variant hover:text-light-primary transition-colors">Dining</a>
+          <a href="../about-location/AboutLocation.html" data-en="Our Retreat" data-es="Nosotros" class="font-label text-nav-label text-light-on-surface-variant hover:text-light-primary transition-colors">Our Retreat</a>
+          <a href="../gallery/Gallery.html" data-en="Gallery" data-es="Galería" class="font-label text-nav-label text-light-primary border-b border-light-primary pb-0.5">Gallery</a>
+          <a href="../contact-availability/ContactAvailability.html" data-en="Contact" data-es="Contacto" class="font-label text-nav-label text-light-on-surface-variant hover:text-light-primary transition-colors">Contact</a>
+        </nav>
+        <div class="flex items-center gap-gutter-md">
+          <button type="button" id="lang-toggle" class="font-label text-label-md text-light-on-surface border border-light-outline-variant rounded-xs px-gutter-sm py-gutter-xs">EN / ES</button>
+          <a href="../contact-availability/ContactAvailability.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-xs bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-secondary transition-colors">
+            <span data-en="Check availability" data-es="Consultar disponibilidad">Check availability</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section-md px-gutter-xl max-w-7xl mx-auto w-full">
+      <div class="mb-gutter-xl">
+        <span class="font-label text-label-md uppercase tracking-widest text-light-tertiary" data-en="Visual Archive · NATIVA" data-es="Archivo Visual · NATIVA">Visual Archive · NATIVA</span>
+        <h1 class="font-display text-display-xl text-light-on-surface mt-gutter-xs" data-en="Light, timber &amp; mist." data-es="Luz, madera y neblina.">Light, timber &amp; mist.</h1>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div role="tablist" aria-label="Gallery categories" class="flex flex-wrap items-center gap-gutter-lg border-b border-light-outline-variant pb-gutter-sm mb-gutter-xl">
+        <button type="button" data-filter="all" class="filter-tab font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-gutter-xs" data-en="All" data-es="Todo">All</button>
+        <button type="button" data-filter="architecture" class="filter-tab font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs" data-en="Architecture" data-es="Arquitectura">Architecture</button>
+        <button type="button" data-filter="nature" class="filter-tab font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs" data-en="Nature" data-es="Naturaleza">Nature</button>
+        <button type="button" data-filter="accommodation" class="filter-tab font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs" data-en="Accommodation" data-es="Alojamientos">Accommodation</button>
+        <button type="button" data-filter="experiences" class="filter-tab font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs" data-en="Experiences" data-es="Experiencias">Experiences</button>
+        <button type="button" data-filter="dining" class="filter-tab font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs" data-en="Dining" data-es="Gastronomía">Dining</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+        <article data-cat="architecture" data-src="../../images/hero_villa_forest.jpg" data-title="Main Villa Pavilion" class="gallery-item cursor-pointer group text-left overflow-hidden rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCI74Zs1dz70fMSpCq9GttngDn_C81jnQoqY2SwFglp0NeKX8rzAJAgw_1SK3bzC2v8ywQXFqNlPBCLCCKxn-DNEis96F26x6erRsF-FFpgBG9uNczY_tQcuCkXRdTbFPqS-05v9zXqCRmhBJVPHrmdspS6UdPmIdA6XlNnorkI7hJHfv27NgSP8BRfg7n12OE9uBwYW2o2MHkjS-DikQ128NypFvEmRjf9Hgmaw_9gj6_7a5makUU0mtkSKg" alt="Main Villa Pavilion" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105"></div>
+          <div class="p-gutter-md"><span class="font-label text-label-sm uppercase text-light-tertiary">Architecture</span><p class="font-headline text-headline-sm text-light-on-surface">Main Villa Pavilion</p></div>
+        </article>
+
+        <article data-cat="nature" data-src="../../images/into_the_wild_canopy.jpg" data-title="Morning Canopy Mist" class="gallery-item cursor-pointer group text-left overflow-hidden rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrB2QddRGK9dDf0oNnYRqYK2nUwrBnKeGVMd7QwcqvYZdjSRvuZsD7U_u_rgfybkRJbc_1FDVuQjtsppp4PDhLhPrDEZu2sGGG25_w6kD269VyJTLBjOQjQkF9G0_JPHAROEsQPyXyYBdmpxXgQ74h0QXPA5jQD4haiTvREk5A05Js83RJhP90ZRN91p84nmLDl3wT42tyb3yMPyuEaKsTaTQumJLzTTOow0_7Z36uNHQgeOyTvA3c2NPrMcIIXBGQ" alt="Morning Canopy Mist" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105"></div>
+          <div class="p-gutter-md"><span class="font-label text-label-sm uppercase text-light-tertiary">Nature</span><p class="font-headline text-headline-sm text-light-on-surface">Morning Canopy Mist</p></div>
+        </article>
+
+        <article data-cat="accommodation" data-src="../../images/canopy_villa.jpg" data-title="Canopy Villa Plunge Pool" class="gallery-item cursor-pointer group text-left overflow-hidden rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCooeCs4ge3rLzuvxzhtbJRq2sf1-GcI5zhR7xfdydqK4SwKaU2JiMfHD2034faC6RWrRg7qtxO8Nyr8Lv2MvwiA1RHeRKw-Ertxyrez4xlXVHLUAKvx_llyJa75P--QKHtDwHkhuXy5yC8BZuju2JnUerBqAbmlsW5WgUufWUEmtFvCNUfJaeb5tt4E2kzn_jABf633jzpW8UG07VmcRXgwDmGJYZf_vzB51xJZWyuzI-Fl8Pwew" alt="Canopy Villa Plunge Pool" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105"></div>
+          <div class="p-gutter-md"><span class="font-label text-label-sm uppercase text-light-tertiary">Accommodation</span><p class="font-headline text-headline-sm text-light-on-surface">Canopy Villa Plunge Pool</p></div>
+        </article>
+
+        <article data-cat="accommodation" data-src="../../images/forest_suite.jpg" data-title="Forest Suite Linen &amp; Teak" class="gallery-item cursor-pointer group text-left overflow-hidden rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAipdB6ey9zhy5tMXrSefqXGdQKWTcRqQRpnQdf2592N5igUW_cevemi_pCDV0jYza7-zUwi86wDopd5NLhiMcmjT86eZljYnKISOdnErN7gIMke8uyzi3-Wq3J1IsXY8YAt4PMzw6qijiDyohzvoFVx7uZ6kCB9jQhwCxCOor6Z9ia_-nejHhxvR56b0UC_4CzAHN_QtjcD57LjvFqgutaPbkYx1IxlyrL6gWtxXgwt3KnO-qmFQ" alt="Forest Suite" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105"></div>
+          <div class="p-gutter-md"><span class="font-label text-label-sm uppercase text-light-tertiary">Accommodation</span><p class="font-headline text-headline-sm text-light-on-surface">Forest Suite Linen &amp; Teak</p></div>
+        </article>
+
+        <article data-cat="experiences" data-src="../../images/exp_hotsprings.jpg" data-title="Volcanic Thermal Waters" class="gallery-item cursor-pointer group text-left overflow-hidden rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBLtdt4cBBQ-q3sqqPVVCHOl9IJBxvNRKJeFXNQK-34yHwYNliOwchlNrffM0edWaIglmkhpO_DXOn7NqKb1y7y9h77baILn7lNFP5_mgMzQxjVVYyqEFJsS4kg7y2-pVnUMIZTvoGbwlkraWZJWgOhR1jXSmX85UhcSSbY5ivZuu9bxmWFQFS6hflqex5XK4eV2-J1k0W3T0pJMo-otXmzhEqygKiwODL3Grlkf31kN-XSMSuhs-zh" alt="Volcanic Thermal Waters" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105"></div>
+          <div class="p-gutter-md"><span class="font-label text-label-sm uppercase text-light-tertiary">Experiences</span><p class="font-headline text-headline-sm text-light-on-surface">Volcanic Thermal Waters</p></div>
+        </article>
+
+        <article data-cat="dining" data-src="../../images/dining_dish.jpg" data-title="San Carlos Tasting Plate" class="gallery-item cursor-pointer group text-left overflow-hidden rounded-xs border border-light-outline-variant bg-light-surface-container-low">
+          <div class="aspect-[4/3] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCkKUZ59LqZrjqAfvVST9S8dhaYAR9t6cLulQgvDAc6WXz_l40fqH6AclcFn8z0TnwAGzuwL2GthL5z3DHVv-BmnE4irRBtX8hNdNziP3Mn87aklRuQ6e-VboID4Z-xtROAeWI0SQYwRxf5vNjglQBa0jL2_SaCqjGfE5EZd_UDxowP4tPeYnhfOBe_kVOXtn8Mta1gn_CUI6-JEd67Gwgm7RWI53VJC_sicEfeCr0ZvGn728Xy" alt="San Carlos Tasting Plate" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105"></div>
+          <div class="p-gutter-md"><span class="font-label text-label-sm uppercase text-light-tertiary">Dining</span><p class="font-headline text-headline-sm text-light-on-surface">San Carlos Tasting Plate</p></div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded image view" class="hidden fixed inset-0 z-50 bg-deep-forest/95 flex flex-col items-center justify-center p-gutter-xl">
+      <button type="button" id="lb-close" aria-label="Close lightbox" class="absolute top-6 right-6 w-11 h-11 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-white/10">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <img id="lb-img" src alt class="max-h-[768px] max-w-5xl w-auto object-contain rounded-xs" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+      <p id="lb-title" class="font-headline text-headline-md text-white mt-gutter-md"></p>
+    </div>
+
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface border-t border-white/10 py-section-md px-gutter-xl">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-warm-linen/70">
+        <span>NATIVA — Boutique Retreat · La Fortuna, Costa Rica</span>
+        <span>Designed &amp; Developed by AB Studio. Concept website — Demonstration project.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.filter-tab');
+      const items = document.querySelectorAll('.gallery-item');
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbTitle = document.getElementById('lb-title');
+      const lbClose = document.getElementById('lb-close');
+      const langBtn = document.getElementById('lang-toggle');
+      let lang = 'en';
+
+      tabs.forEach(t => t.addEventListener('click', () => {
+        const f = t.getAttribute('data-filter');
+        tabs.forEach(x => {
+          const active = x === t;
+          x.className = active
+            ? 'filter-tab font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-gutter-xs'
+            : 'filter-tab font-label text-label-lg text-light-on-surface-variant hover:text-light-primary pb-gutter-xs';
+        });
+        items.forEach(item => {
+          item.classList.toggle('hidden', f !== 'all' && item.getAttribute('data-cat') !== f);
+        });
+      }));
+
+      items.forEach(item => item.addEventListener('click', () => {
+        lbImg.src = item.getAttribute('data-src');
+        lbTitle.textContent = item.getAttribute('data-title');
+        lb.classList.remove('hidden');
+      }));
+
+      lbClose.addEventListener('click', () => lb.classList.add('hidden'));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.add('hidden'); });
+
+      langBtn.addEventListener('click', () => {
+        lang = lang === 'en' ? 'es' : 'en';
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-en]').forEach(el => {
+          el.textContent = el.getAttribute('data-' + lang);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

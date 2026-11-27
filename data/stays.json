@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "forest-suite",
+    "name": "Forest Suite",
+    "capacity": 2,
+    "area": 64,
+    "rate": 460,
+    "beds": [
+      "1 king bed",
+      "1 cama king"
+    ],
+    "headline": [
+      "A terrace among the ferns.",
+      "Una terraza entre helechos."
+    ],
+    "amenities": [
+      "Private moss terrace",
+      "Stone soaking tub",
+      "Organic linen"
+    ],
+    "description": [
+      "Set along the lower moss-lined ridge, our Forest Suites immerse guests at eye level with giant ferns and morning mist.",
+      "Ubicadas junto al sendero de helechos, las Forest Suites sumergen al huésped a la altura del bosque y la neblina matinal."
+    ],
+    "summary": [
+      "Intimate ground-level sanctuary opening directly onto mossy ferns and a private stone soaking tub.",
+      "Refugio íntimo a nivel del bosque con terraza privada y tina de piedra."
+    ]
+  },
+  {
+    "slug": "canopy-villa",
+    "name": "Canopy Villa",
+    "capacity": 3,
+    "area": 110,
+    "rate": 680,
+    "beds": [
+      "1 king bed + daybed",
+      "1 cama king y sofá cama"
+    ],
+    "headline": [
+      "Elevated above the morning mist.",
+      "Elevada sobre la neblina matinal."
+    ],
+    "amenities": [
+      "Heated plunge pool",
+      "Open-air rain shower",
+      "Sunrise deck"
+    ],
+    "description": [
+      "Suspended above the ravine on slender timber piers, each Canopy Villa features a heated volcanic stone plunge pool and uninterrupted treetop views.",
+      "Suspendida sobre el dosel del bosque, cada Canopy Villa cuenta con piscina privada climatizada de piedra volcánica y vistas abiertas."
+    ],
+    "summary": [
+      "Elevated among the treetops with a heated plunge pool, open-air rain shower, and sunrise deck.",
+      "Elevada entre las copas de los árboles con piscina privada y terraza al amanecer."
+    ],
+    "story": [
+      "Designed around existing cedar and almendro trees, the Canopy Villa pairs floor-to-ceiling sliding glass with a private heated basalt plunge pool. Every surface—from hand-troweled lime plaster to woven rattan—invites quiet stillness.",
+      "Diseñada respetando cedros y almendros nativos, la Canopy Villa combina ventanales de piso a techo con una piscina privada climatizada de piedra volcánica."
+    ]
+  },
+  {
+    "slug": "private-retreat",
+    "name": "NATIVA Private Retreat",
+    "capacity": 6,
+    "area": 240,
+    "rate": 1250,
+    "beds": [
+      "2 king beds + 2 daybeds",
+      "2 camas king y 2 sofás cama"
+    ],
+    "headline": [
+      "Two pavilions on a secluded ridge.",
+      "Dos pabellones sobre una loma apartada."
+    ],
+    "amenities": [
+      "Infinity pool",
+      "Private dining pavilion",
+      "Dedicated host"
+    ],
+    "description": [
+      "Our flagship two-pavilion residence set on a secluded ridge, complete with infinity pool, outdoor kitchen, and dedicated retreat host.",
+      "Nuestra residencia insignia de dos pabellones en una colina privada, con piscina infinita, comedor exterior y anfitrión dedicado."
+    ],
+    "summary": [
+      "Two-pavilion residence with infinity pool, private dining terrace, and dedicated retreat host.",
+      "Residencia de dos pabellones con piscina infinita, comedor privado y anfitrión dedicado."
+    ]
+  }
+]

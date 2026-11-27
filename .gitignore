@@ -1,0 +1,41 @@
+# Dependencias y compilación
+node_modules/
+.next/
+dist/
+out/
+.vercel/
+*.tsbuildinfo
+
+# Pruebas, registros y temporales
+.qa/
+coverage/
+playwright-report/
+test-results/
+.cache/
+tmp/
+temp/
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Configuración privada y credenciales
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+_netrc
+.git-credentials
+credentials*.json
+service-account*.json
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
